@@ -48,6 +48,11 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
+## Project Screenshots
+# Home Page
+# Recommendations
+# Analytics Dashboard
+
 ## Note
 
 The `similarity.pkl` file is not included in this repository because it exceeds GitHub's file size limit. The similarity matrix can be regenerated using the provided Jupyter Notebook.
